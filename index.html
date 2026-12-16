@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мумтозбегим Камолова — портфолио</title>
+  <meta name="description" content="Портфолио Мумтозбегим Камоловой: староста класса, социальный координатор школы, будущий frontend-дизайнер.">
+  <meta name="theme-color" content="#0d0407">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Unbounded:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Кастомный курсор (виден только на компьютере) -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Полоска прокрутки сверху -->
+  <div class="progress" aria-hidden="true"></div>
+
+  <!-- Фоновые светящиеся пятна -->
+  <div class="blobs" aria-hidden="true">
+    <span class="blob b1"></span>
+    <span class="blob b2"></span>
+    <span class="blob b3"></span>
+  </div>
+
+  <!-- Плавающие лапки -->
+  <div class="paws" aria-hidden="true">
+    <span style="left:6%;  animation-delay:0s;   font-size:22px">🐾</span>
+    <span style="left:22%; animation-delay:4s;   font-size:16px">🐾</span>
+    <span style="left:48%; animation-delay:8s;   font-size:26px">🐾</span>
+    <span style="left:71%; animation-delay:2s;   font-size:18px">🐾</span>
+    <span style="left:90%; animation-delay:6s;   font-size:24px">🐾</span>
+  </div>
+
+  <!-- Меню -->
+  <header class="nav" id="nav">
+    <a href="#top" class="logo magnetic">М<span>К</span></a>
+    <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><i></i><i></i><i></i></button>
+    <nav class="links" id="links">
+      <a href="#about">Обо мне</a>
+      <a href="#achievements">Достижения</a>
+      <a href="#mission">Мечта</a>
+      <a href="#learning">Учусь</a>
+      <a href="#contact" class="nav-cta">Контакты</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ГЛАВНАЯ -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="hello reveal">Привет, меня зовут</p>
+        <h1 class="reveal" data-delay="1">Мумтозбегим <span class="shimmer">Камолова</span></h1>
+        <p class="typing reveal" data-delay="2"><span id="typed"></span><b class="caret">|</b></p>
+        <p class="lead reveal" data-delay="3">Я учусь в 8 классе, люблю животных и хочу создавать красивые и добрые сайты, которые делают мир немного лучше.</p>
+        <div class="btns reveal" data-delay="4">
+          <a href="#about" class="btn primary magnetic"><span>Узнать обо мне</span></a>
+          <a href="#contact" class="btn ghost magnetic"><span>Написать мне</span></a>
+        </div>
+      </div>
+
+      <div class="hero-art reveal" data-delay="2">
+        <div class="orbit o1"><span>🐾</span></div>
+        <div class="orbit o2"><span>♥</span></div>
+        <div class="avatar-ring">
+          <!--
+            ЧТОБЫ ПОСТАВИТЬ СВОЮ ФОТКУ:
+            1) положи файл в папку assets (например assets/me.jpg)
+            2) удали весь блок <svg>...</svg> ниже
+            3) вместо него вставь: <img src="assets/me.jpg" alt="Мумтозбегим">
+          -->
+          <div class="avatar">
+            <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Милая героиня с пучком и розовым бантиком">
+              <defs>
+                <linearGradient id="bgA" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#3a0a16"/>
+                  <stop offset="1" stop-color="#9c1a3d"/>
+                </linearGradient>
+                <radialGradient id="iris" cx=".5" cy=".4" r=".7">
+                  <stop offset="0" stop-color="#ff9db8"/>
+                  <stop offset="1" stop-color="#6b1230"/>
+                </radialGradient>
+              </defs>
+              <rect width="300" height="300" fill="url(#bgA)"/>
+              <!-- одежда -->
+              <path d="M40 300 C40 242 100 222 150 222 C200 222 260 242 260 300 Z" fill="#2a0711"/>
+              <path d="M112 224 L150 280 L188 224 L174 219 L150 252 L126 219 Z" fill="#f3dfe6"/>
+              <rect x="134" y="188" width="32" height="40" rx="12" fill="#f1cbbd"/>
+              <!-- волосы сзади и пучок -->
+              <circle cx="150" cy="52" r="28" fill="#1f0710"/>
+              <path d="M84 150 C84 84 118 58 150 58 C182 58 216 84 216 150 L214 190 C204 196 196 180 194 160 L106 160 C104 180 96 196 86 190 Z" fill="#1f0710"/>
+              <!-- лицо -->
+              <ellipse cx="150" cy="152" rx="53" ry="58" fill="#f8dccf"/>
+              <!-- чёлка -->
+              <path d="M95 146 C92 92 124 74 150 74 C176 74 208 92 205 146 L198 118 L186 130 L174 110 L162 128 L150 108 L138 128 L126 110 L114 130 L102 118 Z" fill="#1f0710"/>
+              <!-- боковые пряди -->
+              <path d="M96 140 L100 198 L112 156 Z" fill="#1f0710"/>
+              <path d="M204 140 L200 198 L188 156 Z" fill="#1f0710"/>
+              <!-- брови -->
+              <path d="M116 138 Q127 132 138 138" fill="none" stroke="#3a1420" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M162 138 Q173 132 184 138" fill="none" stroke="#3a1420" stroke-width="2.5" stroke-linecap="round"/>
+              <!-- глаза -->
+              <g class="eyes">
+                <ellipse cx="127" cy="158" rx="9" ry="12" fill="#2a0a10"/>
+                <ellipse cx="173" cy="158" rx="9" ry="12" fill="#2a0a10"/>
+                <ellipse cx="127" cy="160" rx="6.5" ry="9" fill="url(#iris)"/>
+                <ellipse cx="173" cy="160" rx="6.5" ry="9" fill="url(#iris)"/>
+                <circle cx="130" cy="153" r="3.2" fill="#fff"/>
+                <circle cx="176" cy="153" r="3.2" fill="#fff"/>
+                <circle cx="124" cy="165" r="1.6" fill="#fff"/>
+                <circle cx="170" cy="165" r="1.6" fill="#fff"/>
+                <path d="M116 150 Q127 142 138 148" fill="none" stroke="#1f0710" stroke-width="3" stroke-linecap="round"/>
+                <path d="M162 148 Q173 142 184 150" fill="none" stroke="#1f0710" stroke-width="3" stroke-linecap="round"/>
+              </g>
+              <!-- румянец, носик, улыбка -->
+              <ellipse cx="108" cy="178" rx="11" ry="6" fill="#ff6b8b" opacity=".4"/>
+              <ellipse cx="192" cy="178" rx="11" ry="6" fill="#ff6b8b" opacity=".4"/>
+              <path d="M148 176 Q150 179 152 176" fill="none" stroke="#c98a86" stroke-width="2" stroke-linecap="round"/>
+              <path d="M141 188 Q150 196 159 188" fill="none" stroke="#8a1c3c" stroke-width="3" stroke-linecap="round"/>
+              <!-- бантик -->
+              <path d="M198 70 L168 52 L171 86 Z" fill="#ff9db8"/>
+              <path d="M198 70 L230 50 L228 88 Z" fill="#ff9db8"/>
+              <circle cx="198" cy="70" r="8" fill="#e0436f"/>
+            </svg>
+          </div>
+        </div>
+        <span class="chip c1">Староста</span>
+        <span class="chip c2">Frontend ✦ Design</span>
+        <span class="chip c3">Animal lover</span>
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Вниз"><span></span></a>
+    </section>
+
+    <!-- Бегущая строка -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>ДИЗАЙН</span><span>✦</span><span>ДОБРОТА</span><span>✦</span><span>ЛИДЕРСТВО</span><span>✦</span><span>ЗАБОТА О ЖИВОМ</span><span>✦</span><span>ОЛИМПИАДЫ</span><span>✦</span>
+        <span>ДИЗАЙН</span><span>✦</span><span>ДОБРОТА</span><span>✦</span><span>ЛИДЕРСТВО</span><span>✦</span><span>ЗАБОТА О ЖИВОМ</span><span>✦</span><span>ОЛИМПИАДЫ</span><span>✦</span>
+      </div>
+    </div>
+
+    <!-- ОБО МНЕ -->
+    <section class="section" id="about">
+      <p class="eyebrow reveal">01 — Обо мне</p>
+      <h2 class="reveal" data-delay="1">Немного <em>обо мне</em></h2>
+      <div class="about-grid">
+        <div class="card about-text reveal tilt" data-delay="1">
+          <p>Я Мумтозбегим, ученица 8 класса. Мне нравится учиться, узнавать новое и помогать другим. В классе я староста, а в школе — социальный координатор: помогаю организовывать добрые и важные дела.</p>
+          <p>Я участвую в олимпиадах и побеждаю в них, потому что люблю пробовать свои силы и не сдаваться. Ещё я очень люблю животных и мечтаю, чтобы моя работа приносила пользу всему живому.</p>
+          <p>Сейчас я осваиваю путь frontend-дизайнера: хочу делать сайты, которые красиво выглядят и удобны для людей.</p>
+        </div>
+        <ul class="facts">
+          <li class="card reveal tilt" data-delay="2"><b>8</b><span>класс</span></li>
+          <li class="card reveal tilt" data-delay="3"><b>🐾</b><span>люблю животных</span></li>
+          <li class="card reveal tilt" data-delay="4"><b>✦</b><span>учусь на frontend-дизайнера</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ДОСТИЖЕНИЯ -->
+    <section class="section" id="achievements">
+      <p class="eyebrow reveal">02 — Достижения</p>
+      <h2 class="reveal" data-delay="1">Чем я <em>горжусь</em></h2>
+      <div class="cards">
+        <article class="card reveal tilt" data-delay="1">
+          <div class="icon">🏆</div>
+          <h3>Победы на олимпиадах</h3>
+          <p>Участвую в школьных и других олимпиадах и занимаю призовые места. Каждая победа — повод учиться ещё усерднее.</p>
+        </article>
+        <article class="card reveal tilt" data-delay="2">
+          <div class="icon">⭐</div>
+          <h3>Староста класса</h3>
+          <p>Помогаю классу быть дружной командой: организую, поддерживаю порядок и слышу каждого одноклассника.</p>
+        </article>
+        <article class="card reveal tilt" data-delay="3">
+          <div class="icon">🤝</div>
+          <h3>Социальный координатор школы</h3>
+          <p>Придумываю и организую школьные социальные дела, которые объединяют людей и помогают тем, кому это нужно.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- МЕЧТА -->
+    <section class="section" id="mission">
+      <div class="mission card reveal">
+        <p class="eyebrow">03 — Моя мечта</p>
+        <h2>Работать на благо <em>всего живого</em></h2>
+        <p class="mission-text">Я хочу учиться и работать так, чтобы приносить пользу людям, животным и природе. Через дизайн и технологии можно рассказать о важном, помочь приютам и сделать добрые идеи заметными.</p>
+        <button class="btn primary magnetic" id="pet"><span>Погладить котика 🐱</span></button>
+        <p class="pet-count" id="petCount" aria-live="polite">Муррр… пока никто не погладил</p>
+      </div>
+    </section>
+
+    <!-- УЧУСЬ -->
+    <section class="section" id="learning">
+      <p class="eyebrow reveal">04 — Что я изучаю</p>
+      <h2 class="reveal" data-delay="1">Мой путь в <em>frontend</em></h2>
+      <div class="skills">
+        <span class="skill reveal" data-delay="1">HTML</span>
+        <span class="skill reveal" data-delay="2">CSS</span>
+        <span class="skill reveal" data-delay="3">JavaScript</span>
+        <span class="skill reveal" data-delay="4">Figma</span>
+        <span class="skill reveal" data-delay="5">UI / UX дизайн</span>
+        <span class="skill reveal" data-delay="6">Анимации</span>
+        <span class="skill reveal" data-delay="7">Цвет и типографика</span>
+      </div>
+      <p class="note reveal">Этот сайт — один из моих первых проектов. Дальше будет только лучше ✨</p>
+    </section>
+
+    <!-- КОНТАКТЫ -->
+    <section class="section" id="contact">
+      <p class="eyebrow reveal">05 — Контакты</p>
+      <h2 class="reveal" data-delay="1">Давай <em>общаться</em></h2>
+      <div class="contact-btns reveal" data-delay="2">
+        <!-- Замени # на свои ссылки -->
+        <a class="btn ghost magnetic" href="#" target="_blank" rel="noopener"><span>Telegram</span></a>
+        <a class="btn ghost magnetic" href="#" target="_blank" rel="noopener"><span>Instagram</span></a>
+        <a class="btn primary magnetic" href="mailto:example@mail.com"><span>Написать на почту</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Мумтозбегим Камолова · сделано с <span class="heart">♥</span></p>
+    <a href="#top" class="to-top magnetic" aria-label="Наверх">↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
